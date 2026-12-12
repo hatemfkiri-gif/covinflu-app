@@ -1,0 +1,29 @@
+{
+  "maladie": "grippe",
+  "description": "Infection respiratoire virale caractérisée par une apparition brutale de fièvre et de douleurs corporelles.",
+  "seuil_min": 3,
+  "symptomes": [
+    {"nom": "fievre", "poids": 3},
+    {"nom": "douleurs_musculaires", "poids": 2},
+    {"nom": "douleurs_articulaires", "poids": 2},
+    {"nom": "maux_de_tete", "poids": 2},
+    {"nom": "fatigue", "poids": 2},
+    {"nom": "toux_seche", "poids": 2},
+    {"nom": "gorge_irritee", "poids": 1},
+    {"nom": "nez_qui_coule", "poids": 1}
+  ],
+  "traitements": {
+    "symptomatiques": [
+      "repos",
+      "hydratation",
+      "antipyretique",
+      "antitussif"
+    ],
+    "conseils": [
+      "se_reposer",
+      "boire_beaucoup_d_eau",
+      "eviter_contact",
+      "porter_masque"
+    ]
+  }
+}

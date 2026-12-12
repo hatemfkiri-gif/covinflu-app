@@ -1,0 +1,11 @@
+
+/.gradle
+/captures/
+/local.properties
+GeneratedPluginRegistrant.java
+.cxx/
+
+# Keep Android signing credentials private
+key.properties
+**/*.keystore
+**/*.jks
